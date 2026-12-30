@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ph-income-tax-calculator.pages.dev/sitemap.xml
